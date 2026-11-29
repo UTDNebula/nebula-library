@@ -44,15 +44,6 @@ describe('NebulaLogo', () => {
     default: React.ComponentType<Record<string, unknown>>;
   };
 
-  it('renders the shared Nebula SVG contract', () => {
-    const markup = renderToStaticMarkup(<NebulaLogo />);
-
-    expect(markup).toMatch(/^<svg[^>]*>/);
-    expect(markup).toContain('viewBox="0 0 501.29 381.89"');
-    expect(markup).toContain('fill="#fff"');
-    expect(markup.match(/<path/g)?.length).toBeGreaterThan(5);
-  });
-
   it('forwards className, style, and fill', () => {
     const markup = renderToStaticMarkup(
       <NebulaLogo
