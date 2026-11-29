@@ -1,6 +1,6 @@
 name: 🪲 Bug Report
 description: File a bug report
-labels: ['Bug']
+type: Bug
 body:
   - type: markdown
     attributes:
@@ -9,14 +9,14 @@ body:
     id: description
     attributes:
       label: Description
-      description: What is the bug?
+      description: Describe the behavior you encountered and what you expected to happen. Include which component or library feature is affected.
     validations:
       required: true
   - type: textarea
     id: steps-to-reproduce
     attributes:
       label: Steps To Reproduce
-      description: Help us reproduce this bug. If helpful, you can include screenshots or logs! Be sure to wrap logs with ```` ```bash ```` before and ```` ``` ```` after.
+      description: Help us reproduce this bug with the steps and a minimal code example. If helpful, you can include screenshots or logs! Be sure to wrap logs with ```` ```bash ```` before and ```` ``` ```` after.
     validations:
       required: true
   - type: textarea
