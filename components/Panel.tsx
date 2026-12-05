@@ -4,7 +4,7 @@ import { ChevronRight } from '@mui/icons-material';
 import { Collapse, IconButton, Skeleton, Typography } from '@mui/material';
 import React, { useState, type ReactNode } from 'react';
 import { twMerge } from 'tailwind-merge';
-import { BaseCard } from './BaseCard';
+import BaseCard from './BaseCard';
 
 type CollapseOptions = {
   /**
@@ -81,7 +81,7 @@ export interface PanelProps extends PanelPropsBase {
   children?: ReactNode;
 }
 
-const Panel = ({
+export default function Panel({
   children,
   heading,
   description,
@@ -97,7 +97,7 @@ const Panel = ({
   slotClassNames,
   style,
   id,
-}: PanelProps) => {
+}: PanelProps) {
   const hasHeading = Boolean(
     startAdornment || heading || endAdornment || enableCollapsing,
   );
@@ -228,15 +228,13 @@ const Panel = ({
       </Collapse>
     </BaseCard>
   );
-};
-
-export default Panel;
+}
 
 interface PanelSkeletonProps {
   className?: string;
 }
 
-export const PanelSkeleton = (props: PanelSkeletonProps) => {
+export function PanelSkeleton(props: PanelSkeletonProps) {
   return (
     <Skeleton
       className={
@@ -247,4 +245,4 @@ export const PanelSkeleton = (props: PanelSkeletonProps) => {
       height={512}
     ></Skeleton>
   );
-};
+}
