@@ -1,4 +1,4 @@
-import { LogoProps, ProjectLogoCombinationProps } from './logoProps';
+import type { LogoProps, ProjectLogoCombinationProps } from './logoProps';
 
 export default function TrendsLogoStandalone(props: LogoProps) {
   return (
