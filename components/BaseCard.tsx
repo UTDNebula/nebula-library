@@ -19,13 +19,13 @@ const variantClasses: Record<CardVariant, string> = {
   transparent: '',
 };
 
-export const BaseCard = ({
+export default function BaseCard({
   children,
   variant = 'flat',
   className = '',
   style,
   id,
-}: BaseCardProps) => {
+}: BaseCardProps) {
   return (
     <div
       {...(id ? { id } : {})}
@@ -40,4 +40,4 @@ export const BaseCard = ({
       {children}
     </div>
   );
-};
+}

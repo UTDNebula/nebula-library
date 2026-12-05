@@ -1,6 +1,6 @@
 import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
-import { BaseCard } from './BaseCard';
+import BaseCard from './BaseCard';
 
 describe('BaseCard', () => {
   it('renders children with the default card styles', () => {
