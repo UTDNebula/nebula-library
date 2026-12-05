@@ -4,8 +4,8 @@ A library of components and more for Nebula Labs projects.
 
 ## Used In
 
-- [Clubs](https://github.com/UTDNebula/utd-clubs/)?
-- [Notebook](https://github.com/UTDNebula/utd-notebook/)?
+- [Clubs](https://github.com/UTDNebula/utd-clubs/)
+- [Notebook](https://github.com/UTDNebula/utd-notebook/)
 
 ## Standards
 
