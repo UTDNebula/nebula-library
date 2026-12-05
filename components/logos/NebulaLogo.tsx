@@ -1,4 +1,4 @@
-import { LogoProps } from './logoProps';
+import type { LogoProps } from './logoProps';
 
 export default function NebulaLogo(props: LogoProps) {
   return (
